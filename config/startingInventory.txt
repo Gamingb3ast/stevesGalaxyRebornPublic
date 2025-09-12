@@ -1,0 +1,4 @@
+MekanismTools:StonePaxel,1,0
+TConstruct:jerky,16,5
+RealisticTorches:TorchLit,8,0
+adventurebackpack:adventureBackpack,1,0,{backpackData:{colorName:"Standard"}}
