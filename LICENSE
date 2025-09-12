@@ -1,25 +1,31 @@
-Contribution License – Noncommercial, Restricted Distribution
+Custom Contribution License – Noncommercial, Restricted Distribution
 
 Copyright (c) 2025 Gamingb3ast
 
-The contents of this license do not apply to the original Steve's Galaxy 
-Legacy modpack, but instead apply to code, writing, documentation, scripts, 
-art, models, and more.
+The contents of this license do not apply to content present in Steve's Galaxy 
+Legacy (the "Original"), but instead apply to code, writing, documentation, scripts, 
+art, sound, models, and other content which was not present in the Original.
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
 Permission is hereby granted to any person obtaining a copy of this 
 software and associated documentation files (the "Software"), to 
-contribute to the software, including the rights to use, modify, merge, 
+contribute to the Software, including the rights to use, modify, merge, 
 pull request, and permit persons to whom the Software is furnished to do
 so, subject to the following conditions:
 
-By submitting a contribution, you agree to license your contribution under
-MIT standard license. No copy or modification of this software shall be 
-distributed or published outside of Curseforge, Modrinth, or GitHub 
-without explicit written permission from the original Author [Gamingb3ast]. 
-No copy or modification of this software shall be distributed or published 
-for commercial purposes. Commercial purposes include, but are not limited to, 
-any use from which the user derives direct or indirect financial benefit, 
-including ad revenue, sponsorships, subscriptions, or platform partner programs. 
+1. By submitting a contribution, you agree to license your contribution under the MIT license. 
+2. No copy or modification of this software shall be 
+   distributed or published outside of Curseforge, Modrinth, or GitHub 
+   without explicit written permission from the Original Author [Gamingb3ast]. 
+3. No copy or modification of this software shall be distributed or published 
+   for commercial purposes without explicit written permission from the 
+   Original Author. 
+    - Commercial purposes include, but are not limited to, 
+      any use from which the user derives direct or indirect financial benefit, 
+      including ad revenue, sponsorships, subscriptions, or platform partner programs. 
+
 Unauthorized use or distribution may constitute copyright infringement 
 and will be subject to legal action.
 
